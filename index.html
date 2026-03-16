@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Survival Tactics — Nairobi</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header class="site-header">
+            <div class="container header-inner">
+                <h1 class="brand">Nairobi Survival</h1>
+                <div class="header-actions">
+                    <button id="toggle-theme" aria-label="Toggle dark mode">🌙</button>
+                    <a class="btn" id="print-checklist">Print Checklist</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="hero">
+                <h2>Practical urban survival tactics for Nairobi residents & visitors</h2>
+                <p>Clear, local-aware guidance: safety, water, food, transport, first aid, and emergency contacts.</p>
+                <div class="hero-actions">
+                    <a href="#checklist" class="btn">Start Checklist</a>
+                    <a href="#tactics" class="btn ghost">Read Tactics</a>
+                </div>
+            </section>
+
+            <section id="tactics" class="cards">
+                <article class="card">
+                    <h3>Situational Awareness</h3>
+                    <p>Keep to well-lit routes, travel in groups where possible, and be mindful around busy transport hubs.</p>
+                </article>
+                <article class="card">
+                    <h3>Transport & Traffic</h3>
+                    <p>Allow extra travel time, use reputable ride services, and avoid displaying valuables in vehicles.</p>
+                </article>
+                <article class="card">
+                    <h3>Water & Food Safety</h3>
+                    <p>Prefer sealed bottled water or boiled/treated water; eat at busy, well-reviewed food vendors.</p>
+                </article>
+                <article class="card">
+                    <h3>First Aid Basics</h3>
+                    <p>Learn CPR, treat wounds promptly, and carry a compact first-aid kit with essentials.</p>
+                </article>
+            </section>
+
+            <section id="checklist" class="checklist">
+                <h2>Personal Survival Checklist</h2>
+                <p>Tap items to mark done — saved locally for quick access.</p>
+                <ul id="checklist-items">
+                    <li><label><input type="checkbox" data-key="id_card"> Carry ID / emergency contact</label></li>
+                    <li><label><input type="checkbox" data-key="first_aid"> Compact first-aid kit</label></li>
+                    <li><label><input type="checkbox" data-key="water"> 1L water bottle</label></li>
+                    <li><label><input type="checkbox" data-key="power"> Portable phone charger</label></li>
+                    <li><label><input type="checkbox" data-key="route"> Know alternate routes</label></li>
+                </ul>
+                <div class="checklist-actions">
+                    <button id="clear-checklist" class="btn ghost">Clear</button>
+                    <button id="share-checklist" class="btn">Share</button>
+                </div>
+            </section>
+
+            <section id="contacts" class="resources">
+                <h2>Emergency Contacts (Nairobi)</h2>
+                <ul>
+                    <li>Emergency (Police/Ambulance): <strong>999 / 112</strong></li>
+                    <li>Nairobi County Emergency Services: <strong>+254 (local)</strong> — verify local number</li>
+                    <li>Kenya Red Cross: <strong>Check local office</strong></li>
+                </ul>
+                <p class="note">Numbers and services may change — verify and save the correct local contacts.</p>
+            </section>
+
+            <section class="learn-more">
+                <h2>Local Preparedness</h2>
+                <p>Keep copies of important documents, learn basic Swahili phrases for emergencies, and store offline maps for Nairobi neighborhoods you frequent.</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <small>© Nairobi Survival — quick tactics for urban resilience. Content for guidance only.</small>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
